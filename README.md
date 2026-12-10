@@ -18,7 +18,7 @@ and a main that uses it.
 
 ## Files
 
-- `main.go` — the CLI entry point
+- `cmd/sprout-example/main.go` — the CLI entry point
 - `greet.go` — the greeting library
 - `greet_test.go` — its test
 - `README.md` — this file
